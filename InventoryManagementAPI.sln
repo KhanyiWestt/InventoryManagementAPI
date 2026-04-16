@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagementAPI", "InventoryManagementAPI\InventoryManagementAPI.csproj", "{6B8ED52C-B423-4B69-9CDC-8D8EE6B65799}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagementAPII.Tests", "InventoryManagementAPII.Tests\InventoryManagementAPII.Tests.csproj", "{23CEAE2C-2383-465C-BD95-78580F207728}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagementAPI.IntegrationTests", "InventoryManagementAPI.IntegrationTests\InventoryManagementAPI.IntegrationTests.csproj", "{E9065AD0-CC5C-44C6-9CF6-388DA77F2061}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B8ED52C-B423-4B69-9CDC-8D8EE6B65799}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B8ED52C-B423-4B69-9CDC-8D8EE6B65799}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B8ED52C-B423-4B69-9CDC-8D8EE6B65799}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B8ED52C-B423-4B69-9CDC-8D8EE6B65799}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23CEAE2C-2383-465C-BD95-78580F207728}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23CEAE2C-2383-465C-BD95-78580F207728}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23CEAE2C-2383-465C-BD95-78580F207728}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23CEAE2C-2383-465C-BD95-78580F207728}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9065AD0-CC5C-44C6-9CF6-388DA77F2061}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9065AD0-CC5C-44C6-9CF6-388DA77F2061}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9065AD0-CC5C-44C6-9CF6-388DA77F2061}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9065AD0-CC5C-44C6-9CF6-388DA77F2061}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A918613-49CC-4ED1-A6CC-A2218DEDC6AA}
+	EndGlobalSection
+EndGlobal
